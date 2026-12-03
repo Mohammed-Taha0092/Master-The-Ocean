@@ -1,6 +1,6 @@
 # 🌊 Master the Ocean
 
-My structured software engineering journey from fundamentals to advanced cloud and AI engineering.
+My structured software engineering journey from fundamentals to advanced Backend with java, cloud and AI engineering.
 
 ## Learning Tracks
 
