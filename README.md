@@ -14,14 +14,14 @@ My structured software engineering journey from fundamentals to advanced Backend
 - MLOps and AI Infrastructure
 - Open Source Engineering
 
-## Objectives
+## Learning Objectives
 
-- Build strong software engineering fundamentals.
-- Develop practical, production-oriented projects.
-- Gain meaningful industry experience through internships.
-- Strengthen problem-solving and system design skills.
-- Continuously improve through hands-on learning.
-
+- Master Core Java and Object-Oriented Programming.
+- Develop strong Data Structures and Algorithms skills.
+- Build scalable backend applications.
+- Explore Cloud Computing and DevOps.
+- Develop real-world engineering projects.
+  
 ## Journey Started on
 
 29 November 2026
