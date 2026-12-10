@@ -22,7 +22,7 @@ My structured software engineering journey from fundamentals to advanced Backend
 - Strengthen problem-solving and system design skills.
 - Continuously improve through hands-on learning.
 
-## Journey Started
+## Journey Started on
 
 29 November 2026
 
