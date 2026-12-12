@@ -12,7 +12,7 @@ public class ArrayStatistics {
             System.out.print("Enter Element "+i+": ");
             numbers[i] = sc.nextInt();
         }
-
+                      
         System.out.println("\n===== ARRAY DETAILS =====\n");
 
         System.out.println("Total Element: "+numbers.length);
