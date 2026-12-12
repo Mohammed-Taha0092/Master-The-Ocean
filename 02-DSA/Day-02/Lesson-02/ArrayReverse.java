@@ -32,7 +32,6 @@ public class ArrayReverse {
         int temp = numbers[left] ;
         numbers[left] = numbers[right] ;
         numbers[right] = temp ;
-
         
         left ++;
         right --;
