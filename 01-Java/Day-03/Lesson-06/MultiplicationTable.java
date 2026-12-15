@@ -7,9 +7,12 @@ public class MultiplicationTable {
         System.out.print("Enter a Number: ");
         int number = sc.nextInt();
         
-        for(int i =0; i <= 9; i ++){
-            int a = i + 1 ;
-            System.out.println(number+" x " +(i+1)+ " = "+ (number * a));
+        System.out.print("How many Multiplications: ");
+        int last = sc.nextInt();
+
+        for(int i = 1; i <= last; i ++){
+            
+            System.out.println(number+" x " +(i)+ " = "+ (number * i));
 
         }
         sc.close();
