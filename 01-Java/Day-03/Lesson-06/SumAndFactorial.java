@@ -1,0 +1,19 @@
+import java.util.Scanner;
+public class SumAndFactorial {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter a Number: ");
+        int number = sc.nextInt();
+        
+        int sum = 0;
+        int factorial = 1;
+        for(int i = 1; i<=number;i++){
+           sum += i;
+           factorial *= i; 
+        }
+        System.out.println("Sum: "+sum);
+        System.out.println("Factorial: "+factorial);
+        sc.close();
+    } 
+}
