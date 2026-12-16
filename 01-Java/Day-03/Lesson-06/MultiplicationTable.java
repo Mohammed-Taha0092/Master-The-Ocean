@@ -13,7 +13,8 @@ public class MultiplicationTable {
         for(int i = 1; i <= last; i ++){
             
             System.out.println(number+" x " +(i)+ " = "+ (number * i));
-
+            
+        
         }
         sc.close();
     }
