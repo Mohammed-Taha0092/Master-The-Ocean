@@ -8,7 +8,7 @@ public class VowelConsonantCounter {
 
         int vowels = 0;
         int consonants = 0;
-
+    
         for (int i = 0; i < input.length(); i++) {
             char ch = Character.toLowerCase(input.charAt(i));
             if (ch >= 'a' && ch <= 'z') {
