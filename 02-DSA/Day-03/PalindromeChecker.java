@@ -4,6 +4,7 @@ public class PalindromeChecker {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter a String: ");
         String st = sc.nextLine();
+        st = st.toLowerCase();
 
         int left = 0;
         int right = st.length()-1;
@@ -19,7 +20,7 @@ public class PalindromeChecker {
                 right--;
             }
         }
-        System.out.println("Srring: "+palindrome);
+        System.out.println("Is String Palindrome? "+palindrome);
         sc.close();
     }
 }
