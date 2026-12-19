@@ -4,7 +4,9 @@ public class PalindromeChecker {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter a String: ");
         String st = sc.nextLine();
-        st = st.toLowerCase();
+       
+        st = st.toUpperCase();
+
 
         int left = 0;
         int right = st.length()-1;
