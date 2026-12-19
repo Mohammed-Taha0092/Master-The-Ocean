@@ -5,6 +5,7 @@ public class CharacterFrequency {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter a string: ");
         String input = sc.nextLine();
+        input = input.toLowerCase();
 
         int[] freq = new int[26];
 
