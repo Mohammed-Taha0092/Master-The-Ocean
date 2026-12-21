@@ -1,3 +1,4 @@
+import java.util.Scanner;
 public class CalculatorMethods {
      static int add(int a, int b){
         return a+b;
@@ -15,7 +16,13 @@ public class CalculatorMethods {
         return a-b;
     }
     public static void main(String[] args) {
-        System.out.println("Addition: "+add(10, 20));
+        Scanner sc = new Scanner(System.in);
+
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+
+        System.out.println("Addition: "+add());
+
         System.out.println("Subtraction: "+subtract(10, 8));
         System.out.println("Multiplication: "+multiply(1, 20));
         System.out.println("Divide: "+divide(2, 5));
