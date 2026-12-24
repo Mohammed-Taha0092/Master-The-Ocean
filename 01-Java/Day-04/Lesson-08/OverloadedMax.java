@@ -1,4 +1,4 @@
-
+import java.util.Scanner;
 public class OverloadedMax {
     static int max(int a, int b){
         if(a>b){
@@ -32,9 +32,25 @@ public class OverloadedMax {
     }
 
     public static void main(String[] args) {
-        
-        System.out.println(max(10, 20));
-        System.out.println(max(10, 20, 30));
-        System.out.println(max(2.5, 3.5));
+
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter First Number: ");
+        int x = sc.nextInt();
+        System.out.print("Enter Second Number: ");
+        int y = sc.nextInt();
+        System.out.println("Max of (" + x + ", " + y + ") = " + max(x, y)+"\n");
+
+        System.out.print("Enter Third Number: ");
+        int z = sc.nextInt();
+        System.out.println("Max of (" + x + ", " + y + ") = " + max(x, y, z)+"\n");
+
+         System.out.print("Enter first double: ");
+        double d1 = sc.nextDouble();
+
+        System.out.print("Enter second double: ");
+        double d2 = sc.nextDouble();
+
+        System.out.println("Max of (" + d1 + ", " + d2 + ") = " + max(d1, d2));
+        sc.close();
     }
 }
