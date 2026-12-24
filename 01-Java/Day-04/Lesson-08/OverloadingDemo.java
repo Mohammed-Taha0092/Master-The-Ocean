@@ -16,6 +16,6 @@ public class OverloadingDemo {
 
         System.out.println(add(10, 20));
         System.out.println(add(10, 20, 30));
-        System.out.println(add(2.5, 3.5));
+        System.out.println(add(2.5,3.5));
     }
 }
