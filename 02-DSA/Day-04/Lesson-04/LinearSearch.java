@@ -13,7 +13,7 @@ public class LinearSearch {
 
         System.out.print("Enter array size: ");
         int size = sc.nextInt();
-        
+
         int[] arr = new int[size];
 
         System.out.println("Enter array elements:");
@@ -28,7 +28,7 @@ public class LinearSearch {
         if (index == -1) {
             System.out.println("Target not found");
         } else {
-            System.out.println("Target found at index: " + index);
+            System.out.println("Target found at index (Staring from 0): " + index);
         }
 
         sc.close();
