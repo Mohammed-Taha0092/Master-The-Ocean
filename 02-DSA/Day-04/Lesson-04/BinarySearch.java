@@ -22,12 +22,12 @@ public class BinarySearch {
 
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        System.out.println("Enter Array size: ");
+        System.out.print("Enter Array size: ");
         int size = sc.nextInt();
 
         int arr[] = new int[size];
 
-        System.out.println("Enter Elements in Ascending order: ");
+        System.out.print("Enter Elements in Ascending order: ");
         for(int i = 0;i<size;i++){
             arr[i] = sc.nextInt();
         }
@@ -40,7 +40,7 @@ public class BinarySearch {
             System.out.println("Target Not Found!!!");
         }
         else{
-            System.out.println("Target Found!!!");
+            System.out.println("Target Found at (Starting from 0): "+index);
         }
 
         sc.close();
