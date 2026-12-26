@@ -70,5 +70,4 @@ public class SearchComparison {
         }
 
         sc.close();
-    }
-}
+    }}
