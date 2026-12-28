@@ -1,7 +1,12 @@
 import java.util.Scanner;
 public class StudentManagementSystem {
     static void showMenu(){
-
+        System.out.println("==== MENU ====\n");
+        System.out.println("1.Add Student");
+        System.out.println("2.Display Students");
+        System.out.println("3.Search Student");
+        System.out.println("4.Update Student");
+        System.out.println("5.Delete Student");
     }
 
     static void addStudent(){
@@ -33,6 +38,8 @@ public class StudentManagementSystem {
 
          boolean running = true;
         while(running){
+
+            showMenu();
             System.out.println("Enter Your Choice: ");
             int choice = sc.nextInt();
 
