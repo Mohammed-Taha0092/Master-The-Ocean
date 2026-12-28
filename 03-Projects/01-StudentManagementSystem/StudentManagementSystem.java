@@ -42,6 +42,11 @@ public class StudentManagementSystem {
 
             showMenu();
             System.out.println("Enter Your Choice: ");
+            if (!sc.hasNextInt()) {
+                System.out.println("Invalid input! Enter a number.");
+                sc.nextLine();
+                continue;
+            }
             int choice = sc.nextInt();
 
             switch (choice) {
