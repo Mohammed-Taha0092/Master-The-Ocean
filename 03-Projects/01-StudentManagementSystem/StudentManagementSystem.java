@@ -1,12 +1,13 @@
 import java.util.Scanner;
 public class StudentManagementSystem {
     static void showMenu(){
-        System.out.println("==== MENU ====\n");
+        System.out.println("\n==== MENU ====\n");
         System.out.println("1.Add Student");
         System.out.println("2.Display Students");
         System.out.println("3.Search Student");
         System.out.println("4.Update Student");
         System.out.println("5.Delete Student");
+        System.out.println("6.Exit");
     }
 
     static void addStudent(){
@@ -45,11 +46,19 @@ public class StudentManagementSystem {
 
             switch (choice) {
                 case 1:
-                    System.out.println("");
+                    addStudent();
                     break;
+                case 2:
+                    displayStudents();
+                    break;
+                case 3:
+                    searchStudent();
+                    break;
+
             
                 default:
-                    break;
+                    System.out.println("Invalid choice!");
+                
             }
         }
 
