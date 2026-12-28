@@ -54,7 +54,15 @@ public class StudentManagementSystem {
                 case 3:
                     searchStudent();
                     break;
-
+                case 4: 
+                    updateStudent();
+                    break;
+                case 5:
+                    deleteStudent();
+                    break;
+                case 6:
+                    running = false;
+                    break;
             
                 default:
                     System.out.println("Invalid choice!");
