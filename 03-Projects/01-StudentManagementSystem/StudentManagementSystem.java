@@ -23,7 +23,22 @@ public class StudentManagementSystem {
 
             System.out.println("Enter Name: ");
             studentNames[studentCount] = sc.nextLine();
-            
+
+            System.out.print("Enter Age: ");
+            studentAges[studentCount] = sc.nextInt();
+            sc.nextLine();
+
+            System.out.println("Enter Course: ");
+            studentCourses[studentCount] = sc.nextLine();
+
+            System.out.print("Enter Marks: ");
+            studentMarks[studentCount] = sc.nextDouble();
+            sc.nextLine();
+
+            studentCount++;
+
+            System.out.println("Student added successfully!");
+
         }
         
     }
