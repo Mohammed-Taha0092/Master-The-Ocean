@@ -44,7 +44,19 @@ public class StudentManagementSystem {
     }
 
     static void displayStudents(){
-        System.out.println("Display All Students");
+       if(studentCount==0){
+        System.out.println("No Data Found");
+        return;
+       }
+       else{
+        for(int i=0;i<studentCount;i++){
+            System.out.println("\nStudent ID: " + studentIds[i]);
+            System.out.println("Name: " + studentNames[i]);
+            System.out.println("Age: " + studentAges[i]);
+            System.out.println("Course: " + studentCourses[i]);
+            System.out.println("Marks: " + studentMarks[i]);
+            }
+       }
 
     }
 
