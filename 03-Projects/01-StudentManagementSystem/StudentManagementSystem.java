@@ -1,3 +1,4 @@
+import java.lang.runtime.SwitchBootstraps;
 import java.util.Scanner;
 public class StudentManagementSystem {
     static void showMenu(){
@@ -11,7 +12,20 @@ public class StudentManagementSystem {
     }
 
     static void addStudent(){
-        System.out.println("Add Student selected");
+        if(studentCount>=MAX_STUDENTS){
+            System.out.println("Student Storage is Full!!!");
+            return;
+        }
+        else{
+            System.out.println("Enter Student ID: ");
+            studentIds[studentCount] = sc.nextInt();
+            sc.nextLine();
+
+            System.out.println("Enter Name: ");
+            studentNames[studentCount] = sc.nextLine();
+            
+        }
+        
     }
 
     static void displayStudents(){
@@ -34,8 +48,18 @@ public class StudentManagementSystem {
 
     }
 
+    static final int MAX_STUDENTS = 100;
+
+    static int[] studentIds = new int[MAX_STUDENTS];
+    static String[] studentNames = new String[MAX_STUDENTS];
+    static int[] studentAges = new int[MAX_STUDENTS];
+    static String[] studentCourses = new String[MAX_STUDENTS];
+    static double[] studentMarks = new double[MAX_STUDENTS];
+
+    static int studentCount = 0;
+    static Scanner sc = new Scanner(System.in);
+
     public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
 
          boolean running = true;
         while(running){
