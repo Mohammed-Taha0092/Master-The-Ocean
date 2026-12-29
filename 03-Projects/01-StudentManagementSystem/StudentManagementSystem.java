@@ -11,24 +11,24 @@ public class StudentManagementSystem {
         System.out.println("6.Exit");
     }
 
-    static void addStudent(){
+    static void addStudent(Scanner sc){
         if(studentCount>=MAX_STUDENTS){
             System.out.println("Student Storage is Full!!!");
             return;
         }
         else{
-            System.out.println("Enter Student ID: ");
+            System.out.print("Enter Student ID: ");
             studentIds[studentCount] = sc.nextInt();
             sc.nextLine();
 
-            System.out.println("Enter Name: ");
+            System.out.print("Enter Name: ");
             studentNames[studentCount] = sc.nextLine();
 
             System.out.print("Enter Age: ");
             studentAges[studentCount] = sc.nextInt();
             sc.nextLine();
 
-            System.out.println("Enter Course: ");
+            System.out.print("Enter Course: ");
             studentCourses[studentCount] = sc.nextLine();
 
             System.out.print("Enter Marks: ");
@@ -50,11 +50,12 @@ public class StudentManagementSystem {
        }
        else{
         for(int i=0;i<studentCount;i++){
+            System.out.println("\n#"+studentCount);
             System.out.println("\nStudent ID: " + studentIds[i]);
             System.out.println("Name: " + studentNames[i]);
             System.out.println("Age: " + studentAges[i]);
             System.out.println("Course: " + studentCourses[i]);
-            System.out.println("Marks: " + studentMarks[i]);
+            System.out.println("Marks: " + studentMarks[i]+"\n");
             }
        }
 
@@ -84,11 +85,12 @@ public class StudentManagementSystem {
     static double[] studentMarks = new double[MAX_STUDENTS];
 
     static int studentCount = 0;
-    static Scanner sc = new Scanner(System.in);
+    
 
     public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
 
-         boolean running = true;
+        boolean running = true;
         while(running){
 
             showMenu();
@@ -102,7 +104,7 @@ public class StudentManagementSystem {
 
             switch (choice) {
                 case 1:
-                    addStudent();
+                    addStudent(sc);
                     break;
                 case 2:
                     displayStudents();
