@@ -1,5 +1,5 @@
-import java.lang.runtime.SwitchBootstraps;
 import java.util.Scanner;
+
 public class StudentManagementSystem {
     static void showMenu(){
         System.out.println("\n==== MENU ====\n");
@@ -50,20 +50,40 @@ public class StudentManagementSystem {
        }
        else{
         for(int i=0;i<studentCount;i++){
-            System.out.println("\n#"+studentCount);
-            System.out.println("\nStudent ID: " + studentIds[i]);
+            System.out.println("\n#Student "+studentCount);
+            System.out.print("Student ID: " + studentIds[i]);
             System.out.println("Name: " + studentNames[i]);
             System.out.println("Age: " + studentAges[i]);
             System.out.println("Course: " + studentCourses[i]);
-            System.out.println("Marks: " + studentMarks[i]+"\n");
+            System.out.println("Marks: " + studentMarks[i]+"");
             }
        }
 
     }
 
-    static void searchStudent(){
-        System.out.println("Search Student");
+    static void searchStudent(Scanner sc){
+        if(studentCount == 0){
+            System.out.println("No Student Available!!");
+            return; 
+        }
+        else{
+            System.out.println("Enter Student ID to search: ");
+            int searchId = sc.nextInt();
+            sc.nextLine();
 
+            boolean found = false;
+            for(int i=0; i < studentCount;i++){
+                if(studentIds[i] == searchId){
+                    System.out.println("\nStudent Found");
+                    found = true;
+                    break;
+                }
+
+                }
+                if(!found){
+                    System.out.println("Student not found!!");
+            }
+        }
     }
 
     static void updateStudent() { 
@@ -110,7 +130,7 @@ public class StudentManagementSystem {
                     displayStudents();
                     break;
                 case 3:
-                    searchStudent();
+                    searchStudent(sc);
                     break;
                 case 4: 
                     updateStudent();
