@@ -74,15 +74,21 @@ public class StudentManagementSystem {
             boolean found = false;
             for(int i=0; i < studentCount;i++){
                 if(studentIds[i] == searchId){
-                    System.out.println("\nStudent Found");
+                    System.out.println("\nStudent Found!");
+                    System.out.println("ID: " + studentIds[i]);
+                    System.out.println("Name: " + studentNames[i]);
+                    System.out.println("Age: " + studentAges[i]);
+                    System.out.println("Course: " + studentCourses[i]);
+                    System.out.println("Marks: " + studentMarks[i]);
+
                     found = true;
                     break;
                 }
-
-                }
-                if(!found){
-                    System.out.println("Student not found!!");
+                
             }
+            if(!found){
+                System.out.println("Student not found!!");
+                }    
         }
     }
 
