@@ -97,6 +97,18 @@ public class StudentManagementSystem {
             System.out.println("No students available!");
             return;
         }
+        else{
+            System.out.println("Student ID to Update: ");
+            int searchId = sc.nextInt();
+            sc.nextLine();
+
+            boolean found = false;
+            for(int i = 0; i< studentCount; i++){
+                if (studentIds[i]==searchId){
+                    System.out.println("Student Found");
+                }
+            }
+        }
 
     }
 
