@@ -105,19 +105,19 @@ public class StudentManagementSystem {
             boolean found = false;
             for(int i = 0; i< studentCount; i++){
                 if (studentIds[i]==searchId){
-                    System.out.println("Student Found");
+                    System.out.println("\nStudent Found");
 
                     System.out.print("Enter New Name: ");
                     studentNames[i] = sc.nextLine();
 
-                    System.out.println("Enter New Age: ");
+                    System.out.print("Enter New Age: ");
                     studentAges[i] = sc.nextInt();
                     sc.nextLine();
 
-                    System.out.println("Enter New Course: ");
+                    System.out.print("Enter New Course: ");
                     studentCourses[i] = sc.nextLine();
 
-                    System.out.println("Enter New Marks: ");
+                    System.out.print("Enter New Marks: ");
                     studentMarks[i] = sc.nextDouble();
                     sc.nextLine();
 
@@ -134,8 +134,14 @@ public class StudentManagementSystem {
 
     }
 
-    static void deleteStudent() {
-        System.out.println("Delete Student");
+    static void deleteStudent(Scanner sc) {
+        if(studentCount == 0){
+            System.out.println("No Student Available");
+            return;
+        }
+        else{
+
+        }
 
     }
 
@@ -178,7 +184,7 @@ public class StudentManagementSystem {
                     updateStudent(sc);
                     break;
                 case 5:
-                    deleteStudent();
+                    deleteStudent(sc);
                     break;
                 case 6:
                     running = false;
