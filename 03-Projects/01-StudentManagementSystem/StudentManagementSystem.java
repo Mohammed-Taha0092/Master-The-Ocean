@@ -106,8 +106,28 @@ public class StudentManagementSystem {
             for(int i = 0; i< studentCount; i++){
                 if (studentIds[i]==searchId){
                     System.out.println("Student Found");
+
+                    System.out.print("Enter New Name: ");
+                    studentNames[i] = sc.nextLine();
+
+                    System.out.println("Enter New Age: ");
+                    studentAges[i] = sc.nextInt();
+                    sc.nextLine();
+
+                    System.out.println("Enter New Course: ");
+                    studentCourses[i] = sc.nextLine();
+
+                    System.out.println("Enter New Marks: ");
+                    studentMarks[i] = sc.nextDouble();
+                    sc.nextLine();
+
+                    System.out.println("Student Updated Successfully!!");
+
+                    found = true;
+                    break;
                 }
             }
+            
         }
 
     }
