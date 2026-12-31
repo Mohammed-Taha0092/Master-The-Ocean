@@ -140,8 +140,24 @@ public class StudentManagementSystem {
             return;
         }
         else{
+            System.out.println("Enter Student ID to Delete: ");
+            int searchId = sc.nextInt();
+            sc.nextLine();
 
-        }
+            int index = -1;
+
+        for (int i = 0; i < studentCount; i++) {
+
+            if (studentIds[i] == searchId) {
+            index = i;
+            break;
+            }
+        } 
+        if (index == -1) {
+        System.out.println("Student not found!");
+        return;
+        }   
+    }
 
     }
 
