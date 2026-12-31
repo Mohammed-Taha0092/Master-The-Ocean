@@ -127,7 +127,9 @@ public class StudentManagementSystem {
                     break;
                 }
             }
-            
+            if(!found){
+                System.out.println("Student not Found!!");
+            }
         }
 
     }
