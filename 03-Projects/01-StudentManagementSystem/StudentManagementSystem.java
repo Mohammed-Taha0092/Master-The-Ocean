@@ -92,8 +92,11 @@ public class StudentManagementSystem {
         }
     }
 
-    static void updateStudent() { 
-        System.out.println("Update Student");
+    static void updateStudent(Scanner sc) { 
+        if(studentCount == 0){
+            System.out.println("No students available!");
+            return;
+        }
 
     }
 
@@ -112,7 +115,6 @@ public class StudentManagementSystem {
 
     static int studentCount = 0;
     
-
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
@@ -139,7 +141,7 @@ public class StudentManagementSystem {
                     searchStudent(sc);
                     break;
                 case 4: 
-                    updateStudent();
+                    updateStudent(sc);
                     break;
                 case 5:
                     deleteStudent();
