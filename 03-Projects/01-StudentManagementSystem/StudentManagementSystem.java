@@ -156,7 +156,19 @@ public class StudentManagementSystem {
         if (index == -1) {
         System.out.println("Student not found!");
         return;
-        }   
+        }
+        for (int i = index; i < studentCount - 1; i++) {
+
+            studentIds[i] = studentIds[i + 1];
+            studentNames[i] = studentNames[i + 1];
+            studentAges[i] = studentAges[i + 1];
+            studentCourses[i] = studentCourses[i + 1];
+            studentMarks[i] = studentMarks[i + 1];
+        }
+        
+        studentCount--;
+
+        System.out.println("Student deleted successfully!");
     }
 
     }
