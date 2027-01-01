@@ -36,14 +36,14 @@ public class StudentManagementSystem {
             studentNames[studentCount] = sc.nextLine();
 
             System.out.print("Enter Age: ");
-            studentAges[studentCount] = sc.nextInt();
+            studentAges[studentCount] = readValidAge(sc);
             sc.nextLine();
 
             System.out.print("Enter Course: ");
             studentCourses[studentCount] = sc.nextLine();
 
             System.out.print("Enter Marks: ");
-            studentMarks[studentCount] = sc.nextDouble();
+            studentMarks[studentCount] = readValidMarks(sc);
             sc.nextLine();
 
             studentCount++;
@@ -121,7 +121,7 @@ public class StudentManagementSystem {
                     studentNames[i] = sc.nextLine();
 
                     System.out.print("Enter New Age: ");
-                    studentAges[i] = sc.nextInt();
+                    studentAges[i] = readValidAge(sc);
                     sc.nextLine();
 
                     System.out.print("Enter New Course: ");
