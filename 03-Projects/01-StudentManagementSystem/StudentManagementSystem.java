@@ -218,7 +218,15 @@ public class StudentManagementSystem {
                 else{
                     double marks = sc.nextDouble();
                     sc.nextLine();
+
+                    if(marks >= 0 && marks <= 100){
+                        return marks;
+                    }
+                    else{
+                        System.out.println("Marks must be under 0 to 100");
+                    }
                 }
+
         }
     }
     static final int MAX_STUDENTS = 100;
