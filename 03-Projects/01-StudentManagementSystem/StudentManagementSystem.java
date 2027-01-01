@@ -17,9 +17,20 @@ public class StudentManagementSystem {
             return;
         }
         else{
+            
             System.out.print("Enter Student ID: ");
-            studentIds[studentCount] = sc.nextInt();
+            int newId = sc.nextInt();
             sc.nextLine();
+
+            for (int i = 0; i < studentCount; i++) {
+
+                if (studentIds[i] == newId) {
+                    System.out.println("Student ID already exists!");
+                    return;
+                }
+            }
+
+            studentIds[studentCount] = newId;
 
             System.out.print("Enter Name: ");
             studentNames[studentCount] = sc.nextLine();
@@ -50,12 +61,11 @@ public class StudentManagementSystem {
        }
        else{
         for(int i=0;i<studentCount;i++){
-            System.out.println("\n#Student "+studentCount);
-            System.out.print("Student ID: " + studentIds[i]);
+            System.out.println("Student ID: " + studentIds[i]);
             System.out.println("Name: " + studentNames[i]);
             System.out.println("Age: " + studentAges[i]);
             System.out.println("Course: " + studentCourses[i]);
-            System.out.println("Marks: " + studentMarks[i]+"");
+            System.out.println("Marks: " + studentMarks[i]);
             }
        }
 
@@ -171,6 +181,29 @@ public class StudentManagementSystem {
         System.out.println("Student deleted successfully!");
     }
 
+}
+
+    static int readValidAge(Scanner sc){
+        while(true){
+            System.out.println("Enter Age: ");
+                if(!sc.hasNextInt()){
+                    System.out.println("Please enter a Valid Age: ");
+                    sc.nextLine();
+                    continue;
+                }
+                else{
+                    int age = sc.nextInt();
+                    sc.nextLine();
+
+                    if(age >=1 && age <=120){
+                        return age;
+                    }
+                    else{
+                        System.out.println("Age Must be betwwen 1 and 120 !!");
+                    }
+                }
+        }
+        
     }
 
     static final int MAX_STUDENTS = 100;
@@ -223,6 +256,6 @@ public class StudentManagementSystem {
                 
             }
         }
-
+        sc.close();
     }
 }
