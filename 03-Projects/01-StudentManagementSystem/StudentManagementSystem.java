@@ -167,6 +167,16 @@ public class StudentManagementSystem {
         System.out.println("Student not found!");
         return;
         }
+        else{
+            System.out.println("Are you sure you want to delete "+studentNames[index]+" ? (Y/N)");
+            String confirmation = sc.nextLine();
+
+            if (!confirmation.equalsIgnoreCase("Y")) {
+                System.out.println("Deletion cancelled!");
+                return;
+            }
+        }
+
         for (int i = index; i < studentCount - 1; i++) {
 
             studentIds[i] = studentIds[i + 1];
@@ -185,7 +195,7 @@ public class StudentManagementSystem {
 
     static int readValidAge(Scanner sc){
         while(true){
-            System.out.println("Enter Age: ");
+            
                 if(!sc.hasNextInt()){
                     System.out.println("Please enter a Valid Age: ");
                     sc.nextLine();
@@ -209,7 +219,7 @@ public class StudentManagementSystem {
     static double readValidMarks(Scanner sc){
 
         while (true) {
-            System.out.print("Enter Marks (0-100): ");
+            
                 if (!sc.hasNextDouble()) {
                     System.out.println("Please enter valid marks!");
                     sc.nextLine();
