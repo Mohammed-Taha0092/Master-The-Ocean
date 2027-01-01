@@ -128,7 +128,7 @@ public class StudentManagementSystem {
                     studentCourses[i] = sc.nextLine();
 
                     System.out.print("Enter New Marks: ");
-                    studentMarks[i] = sc.nextDouble();
+                    studentMarks[i] = readValidMarks(sc);
                     sc.nextLine();
 
                     System.out.println("Student Updated Successfully!!");
