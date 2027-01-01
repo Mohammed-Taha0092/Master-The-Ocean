@@ -37,14 +37,14 @@ public class StudentManagementSystem {
 
             System.out.print("Enter Age: ");
             studentAges[studentCount] = readValidAge(sc);
-            sc.nextLine();
+            
 
             System.out.print("Enter Course: ");
             studentCourses[studentCount] = sc.nextLine();
 
             System.out.print("Enter Marks: ");
             studentMarks[studentCount] = readValidMarks(sc);
-            sc.nextLine();
+            
 
             studentCount++;
 
@@ -61,7 +61,7 @@ public class StudentManagementSystem {
        }
        else{
         for(int i=0;i<studentCount;i++){
-            System.out.println("Student ID: " + studentIds[i]);
+            System.out.println("\nStudent ID: " + studentIds[i]);
             System.out.println("Name: " + studentNames[i]);
             System.out.println("Age: " + studentAges[i]);
             System.out.println("Course: " + studentCourses[i]);
@@ -122,14 +122,14 @@ public class StudentManagementSystem {
 
                     System.out.print("Enter New Age: ");
                     studentAges[i] = readValidAge(sc);
-                    sc.nextLine();
+                    
 
                     System.out.print("Enter New Course: ");
                     studentCourses[i] = sc.nextLine();
 
                     System.out.print("Enter New Marks: ");
                     studentMarks[i] = readValidMarks(sc);
-                    sc.nextLine();
+                    
 
                     System.out.println("Student Updated Successfully!!");
 
