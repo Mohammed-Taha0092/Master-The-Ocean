@@ -205,7 +205,22 @@ public class StudentManagementSystem {
         }
         
     }
+    
+    static double readValidMarks(Scanner sc){
 
+        while (true) {
+            System.out.print("Enter Marks (0-100): ");
+                if (!sc.hasNextDouble()) {
+                    System.out.println("Please enter valid marks!");
+                    sc.nextLine();
+                    continue;
+                }
+                else{
+                    double marks = sc.nextDouble();
+                    sc.nextLine();
+                }
+        }
+    }
     static final int MAX_STUDENTS = 100;
 
     static int[] studentIds = new int[MAX_STUDENTS];
